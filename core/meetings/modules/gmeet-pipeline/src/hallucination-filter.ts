@@ -46,6 +46,7 @@ const CREDIT_PATTERNS: RegExp[] = [
   /(?:^|[\s.,])субтитры\s+(?:сделал|сделала|делал|делала|создавал|создал|создала|подогнал|подготовил|подготовила|сделаны|выполнил|перевёл|перевел)(?:$|[\s.,!])/i,
   /\bsubtitles?\s+(?:by|made by|created by|edited by)\b/i,
   /\bamara\.org\b/i,
+  /^sous-titrage\s+st['’]\s*501\b/i,
 ];
 
 /** OUTROS — sign-offs from the end of a video. People do say some of these, so they are dropped

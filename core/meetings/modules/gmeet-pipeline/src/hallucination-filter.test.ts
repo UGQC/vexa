@@ -50,6 +50,8 @@ check('ru credits with names → dropped', isHallucination("Редактор с�
 check('ru "Субтитры сделал <name>" → dropped', isHallucination("Субтитры сделал Иван Петров", { voiced: true }) === true);
 check('ru "Субтитры подготовила <name>" → dropped', isHallucination("Субтитры подготовила М. Сидорова") === true);
 check('en "Subtitles by <name>" → dropped', isHallucination("Subtitles by the Amara.org community", { voiced: true }) === true);
+check("fr \"Sous-titrage ST' 501\" → dropped", isHallucination("Sous-titrage ST' 501", { voiced: true }) === true);
+check("fr speech about subtitles is kept", isHallucination("Le sous-titrage de la vidéo est prêt", { voiced: true }) === false);
 // Outros: dropped on a window with no speech energy, kept when somebody actually said it.
 check('"Thanks for watching, see you!" on a silent window → dropped', isHallucination("Thanks for watching, see you!", { voiced: false }) === true);
 check('"Спасибо за внимание" on a silent window → dropped', isHallucination("Спасибо за внимание.", { voiced: false }) === true);
