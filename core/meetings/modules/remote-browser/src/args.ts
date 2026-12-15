@@ -19,7 +19,7 @@
 // captcha/blocking states. Chrome binds 9222 on 127.0.0.1; the entrypoint socat relay
 // re-exposes it on 0.0.0.0:9223 for the gateway to reach across the docker network.
 export const CDP_DEBUG_ARGS = [
-  '--remote-debugging-port=9222',
+  '--remote-debugging-port=9224',
   '--remote-debugging-address=0.0.0.0',
   '--remote-allow-origins=*',
 ];
